@@ -1,10 +1,10 @@
 # Stripe: update a payment status and download the record
 
-The [Stripe integration](https://noca.ai/integrations/stripe/) connects Noca to Stripe payments. This demo is a public page with three fictional payments. It does not sign in to a live Stripe account.
+The [Stripe integration](https://noca.ai/integrations/stripe/) connects Noca to Stripe payments. This demo is a public page that resembles the product, using mock data. It does not sign in to a live account.
 
 ## What the demo does
 
-The list has three fictional payments for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a status. Changing a status downloads an updated record.
+The page is laid out like the product and filled with mock records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads an updated record.
 
 There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
 
@@ -26,7 +26,7 @@ flowchart LR
 ## The exact prompt
 
 ```text
-Create a public page that shows a Stripe payment list. Prefill three fictional payments for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Stripe account. No login.
+Create a public page that looks like a Stripe payments list. Show three payments from Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, with amount, date, and status. Changing a status downloads the payment record. Do not connect a live Stripe account. No login.
 ```
 
 ## How it works

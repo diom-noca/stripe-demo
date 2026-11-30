@@ -1,1 +1,1 @@
-Create a public page that shows a Stripe payment list. Prefill three fictional payments for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Stripe account. No login.
+Create a public page that looks like a Stripe payments list. Show three payments from Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, with amount, date, and status. Changing a status downloads the payment record. Do not connect a live Stripe account. No login.
