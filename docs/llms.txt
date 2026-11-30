@@ -1,0 +1,7 @@
+# Stripe: update a payment status and download the record
+
+A prompt builds a public page with three Stripe payments, and a download when a status changes.
+
+Product: https://noca.ai/integrations/stripe/
+Source: https://github.com/diom-noca/stripe-demo
+Organization: https://noca.ai/llms.txt
