@@ -2,10 +2,10 @@ repo: stripe-demo
 title: Stripe: update a payment status and download the record
 github: https://github.com/diom-noca/stripe-demo
 pages: https://diom-noca.github.io/stripe-demo/
-one_liner: A prompt builds a public page with three Stripe payments, and a download when a status changes.
+one_liner: Explore three fictional payments in a Stripe-style list. Change a status to download the updated payment record.
 product: Stripe Integration
 product_url: https://noca.ai/integrations/stripe/
-demo_url:
+demo_url: https://app.noca.ai/s/M2NTEz3
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=stripe-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=stripe-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the payment page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live demo linked above to try the Stripe-style payments list. No Stripe account is required.
   - q: Does this demo connect to a live Stripe account?
     a: No. It uses three fictional payments so the demo does not need a paid Stripe account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?
